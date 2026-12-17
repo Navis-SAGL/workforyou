@@ -4,97 +4,182 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Work For You · Personale per ristoranti a Milano e in Lombardia</title>
-<meta name="description" content="Work For You fornisce personale di sala, bar, cucina e lavapiatti ai ristoranti di Milano e della Lombardia, a turni di pranzo e di cena.">
-<style>
-  :root { --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --accent:#0f7a5a; --bg:#f7f8f9; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
-  .wrap { max-width:880px; margin:0 auto; padding:0 22px; }
-  header { border-bottom:1px solid var(--line); }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; padding-top:18px; padding-bottom:18px; }
-  .logo { font-weight:800; font-size:20px; letter-spacing:.3px; }
-  .logo span { color:var(--accent); }
-  nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:15px; }
-  .hero { background:var(--bg); padding:64px 0 56px; }
-  .hero h1 { font-size:36px; line-height:1.2; margin:0 0 14px; }
-  .hero p { font-size:18px; color:var(--muted); margin:0 0 26px; max-width:640px; }
-  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:12px 20px; border-radius:8px; font-weight:600; }
-  section { padding:48px 0; border-bottom:1px solid var(--line); }
-  h2 { font-size:24px; margin:0 0 16px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin-top:8px; }
-  .card { border:1px solid var(--line); border-radius:10px; padding:16px; }
-  .card b { display:block; margin-bottom:4px; }
-  .card small { color:var(--muted); font-size:14px; }
-  ol { padding-left:20px; } ol li { margin-bottom:8px; }
-  .contact p { margin:6px 0; }
-  .contact a { color:var(--accent); }
-  .privacy p { color:var(--muted); font-size:15px; }
-  footer { padding:28px 0 40px; color:var(--muted); font-size:14px; }
-  @media (max-width:560px){ .hero h1{font-size:28px;} nav{display:none;} }
-</style>
+<meta name="description" content="Work For You fornisce personale di sala, bar, cucina e lavapiatti ai ristoranti di Milano e della Lombardia, per i turni di pranzo e di cena.">
+<link rel="canonical" href="https://navis-sagl.github.io/workforyou/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f7a5a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Work For You">
+<meta property="og:title" content="Work For You · Personale per ristoranti a Milano e in Lombardia">
+<meta property="og:description" content="Sala, bar, cucina e lavapiatti per i turni di pranzo e di cena, con un team di collaboratori organizzato.">
+<meta property="og:url" content="https://navis-sagl.github.io/workforyou/">
+<meta property="og:image" content="https://navis-sagl.github.io/workforyou/assets/og.jpg">
+<link rel="preload" as="image" href="assets/hero.jpg" media="(min-width: 761px)">
+<link rel="preload" as="image" href="assets/hero-960.jpg" media="(max-width: 760px)">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Work For You","legalName":"WORK FOR YOU DI COSTANTINO DAVIDE MARIO","vatID":"IT12795000962","telephone":"+393513275542","url":"https://navis-sagl.github.io/workforyou/","image":"https://navis-sagl.github.io/workforyou/assets/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Viale Certosa 281","postalCode":"20151","addressLocality":"Milano","addressRegion":"MI","addressCountry":"IT"},"areaServed":["Milano","Lombardia"]}
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="logo">Work <span>For You</span></div>
-    <nav><a href="#servizi">Servizi</a><a href="#collaboratori">Collaboratori</a><a href="#contatti">Contatti</a></nav>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="Work For You, inizio pagina">
+      <span class="mark" aria-hidden="true">W</span>
+      <span>Work <em>For You</em></span>
+    </a>
+    <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" class="menu">
+      <a href="#servizi">Servizi</a>
+      <a href="#come-lavoriamo">Come lavoriamo</a>
+      <a href="#lavora-con-noi">Lavora con noi</a>
+      <a href="#contatti">Contatti</a>
+      <a class="btn btn-sm" href="#contatti">Contattaci</a>
+    </nav>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>Personale per ristoranti a Milano e in Lombardia</h1>
-    <p>Work For You fornisce ai ristoranti personale di sala, bar, cucina e lavapiatti per i turni di pranzo e di cena, con un team di collaboratori già formati e organizzati.</p>
-    <a class="btn" href="#contatti">Contattaci</a>
-  </div>
-</div>
+<main>
 
-<section id="servizi">
-  <div class="wrap">
-    <h2>Servizi</h2>
-    <p>Mettiamo a disposizione dei ristoranti il personale che serve, quando serve: per coprire i turni della settimana, i weekend e i periodi di maggior lavoro.</p>
-    <div class="grid">
-      <div class="card"><b>Sala</b><small>Camerieri e personale di servizio</small></div>
-      <div class="card"><b>Bar</b><small>Barman e banconisti</small></div>
-      <div class="card"><b>Cucina</b><small>Cuochi e aiuto cucina</small></div>
-      <div class="card"><b>Lavapiatti</b><small>Supporto in cucina</small></div>
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow light">Milano · Lombardia</p>
+    <h1>Personale per ristoranti a Milano e in Lombardia</h1>
+    <p class="lead">Sala, bar, cucina e lavapiatti per i turni di pranzo e di cena, con un team di collaboratori organizzato.</p>
+    <div class="actions">
+      <a class="btn" href="#contatti" data-tipo="ristorante">Sono un ristorante</a>
+      <a class="btn btn-ghost" href="#contatti" data-tipo="lavoro">Cerco lavoro</a>
     </div>
   </div>
 </section>
 
-<section id="collaboratori">
+<div class="strip">
+  <div class="wrap strip-in">
+    <div><b>4 ruoli</b><span>Sala, bar, cucina, lavapiatti</span></div>
+    <div><b>Pranzo e cena</b><span>Turni in settimana e nel weekend</span></div>
+    <div><b>Milano e Lombardia</b><span>Sede in Viale Certosa, Milano</span></div>
+    <div><b>Turni su WhatsApp</b><span>Disponibilità raccolte ogni settimana</span></div>
+  </div>
+</div>
+
+<section id="servizi" class="sec">
   <div class="wrap">
-    <h2>Per i nostri collaboratori</h2>
-    <p>Organizziamo i turni in modo semplice, direttamente su WhatsApp:</p>
-    <ol>
-      <li>Due volte a settimana ricevi un messaggio sul numero WhatsApp di Work For You per la raccolta delle disponibilità.</li>
-      <li>Rispondi SÌ se vuoi lavorare e indica i giorni e i turni (pranzo, cena o entrambi), oppure NO se quella settimana non sei disponibile.</li>
-      <li>Work For You organizza i turni della settimana con i ristoranti.</li>
+    <div class="head">
+      <p class="eyebrow">Servizi</p>
+      <h2>Il personale che serve, quando serve</h2>
+      <p>Mettiamo a disposizione dei ristoranti il personale che serve, quando serve: per coprire i turni della settimana, i weekend e i periodi di maggior lavoro.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3v7a2 2 0 0 0 4 0V3M9 12v9M17 3c-2.2 1.6-3 4.6-3 8h3v10"/></svg></div>
+        <h3>Sala</h3><p>Camerieri e personale di servizio</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16l-8 9-8-9zM12 13v7M8 20h8M7.5 8h9"/></svg></div>
+        <h3>Bar</h3><p>Barman e banconisti</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 14h10v6H7zM7 14a4 4 0 0 1-.6-7.9A5 5 0 0 1 12 3a5 5 0 0 1 5.6 3.1A4 4 0 0 1 17 14M7 17h10"/></svg></div>
+        <h3>Cucina</h3><p>Cuochi e aiuto cucina</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><circle cx="12" cy="13" r="3.5"/><path d="M18 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/></svg></div>
+        <h3>Lavapiatti</h3><p>Supporto in cucina</p>
+      </article>
+    </div>
+    <div class="photos">
+      <figure><img src="assets/sala.jpg" alt="Sala di un ristorante apparecchiata" width="800" height="600" loading="lazy"><figcaption>Sala</figcaption></figure>
+      <figure><img src="assets/bar.jpg" alt="Bancone bar di un ristorante" width="800" height="600" loading="lazy"><figcaption>Bar</figcaption></figure>
+      <figure><img src="assets/cucina.jpg" alt="Cuoco che impiatta in una cucina professionale" width="800" height="600" loading="lazy"><figcaption>Cucina</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="come-lavoriamo" class="sec alt">
+  <div class="wrap split">
+    <div class="split-img"><img src="assets/lavoro.jpg" alt="Cuoco al lavoro in una cucina professionale" width="900" height="1000" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Come lavoriamo</p>
+      <h2>Tre passi, nessun pensiero</h2>
+      <ol class="steps">
+        <li><span>1</span><p>Ci dici di quante persone hai bisogno, per quali giorni e turni.</p></li>
+        <li><span>2</span><p>Organizziamo il team tra i nostri collaboratori disponibili.</p></li>
+        <li><span>3</span><p>Il personale arriva al tuo locale per il turno.</p></li>
+      </ol>
+      <a class="btn" href="#contatti" data-tipo="ristorante">Richiedi personale</a>
+    </div>
+  </div>
+</section>
+
+<section id="lavora-con-noi" class="sec dark">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow light">Lavora con noi</p>
+      <h2>Per i nostri collaboratori</h2>
+      <p>Organizziamo i turni in modo semplice, direttamente su WhatsApp:</p>
+    </div>
+    <ol class="tiles">
+      <li><span>1</span><p>Due volte a settimana ricevi un messaggio sul numero WhatsApp di Work For You per la raccolta delle disponibilità.</p></li>
+      <li><span>2</span><p>Rispondi SÌ se vuoi lavorare e indica i giorni e i turni (pranzo, cena o entrambi), oppure NO se quella settimana non sei disponibile.</p></li>
+      <li><span>3</span><p>Work For You organizza i turni della settimana con i ristoranti.</p></li>
     </ol>
-    <p>Puoi chiedere in qualsiasi momento di non ricevere più questi messaggi scrivendolo al numero di Work For You.</p>
+    <p class="note">Puoi chiedere in qualsiasi momento di non ricevere più questi messaggi scrivendolo al numero di Work For You.</p>
+    <a class="btn btn-light" href="#contatti" data-tipo="lavoro">Voglio lavorare con voi</a>
   </div>
 </section>
 
-<section id="contatti" class="contact">
-  <div class="wrap">
-    <h2>Contatti</h2>
-    <p><b>Telefono e WhatsApp:</b> <a href="tel:+393513275542">+39 351 327 5542</a></p>
-    <p><b>Sede:</b> Viale Certosa 281, 20151 Milano (MI)</p>
-    <p><b>Zona di lavoro:</b> Milano e Lombardia</p>
+<section id="contatti" class="sec">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Contatti</p>
+      <h2>Lasciaci i tuoi contatti</h2>
+      <p>Sei un ristorante e cerchi personale, oppure vuoi lavorare con noi? Lascia i tuoi dati: ti ricontattiamo noi.</p>
+      <div class="form-box" id="modulo-contatti">
+        <iframe src="https://api.leadconnectorhq.com/widget/form/rsJnqolzS1bVdDwbusyo" id="inline-rsJnqolzS1bVdDwbusyo" style="width:100%;border:none;border-radius:12px" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Contatti sito Work For You" data-layout-iframe-id="inline-rsJnqolzS1bVdDwbusyo" data-form-id="rsJnqolzS1bVdDwbusyo" title="Modulo contatti Work For You" loading="lazy"></iframe>
+        <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
+      </div>
+    </div>
+    <aside class="info">
+      <h3>Work For You</h3>
+      <dl>
+        <dt>Telefono e WhatsApp</dt>
+        <dd><a href="tel:+393513275542">+39 351 327 5542</a></dd>
+        <dt>Sede</dt>
+        <dd>Viale Certosa 281<br>20151 Milano (MI)</dd>
+        <dt>Zona di lavoro</dt>
+        <dd>Milano e Lombardia</dd>
+      </dl>
+      <a class="btn btn-wa" href="https://wa.me/393513275542" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>
+        Scrivici su WhatsApp
+      </a>
+    </aside>
   </div>
 </section>
 
-<section id="privacy" class="privacy">
-  <div class="wrap">
-    <h2>Privacy</h2>
-    <p>Titolare del trattamento è WORK FOR YOU DI COSTANTINO DAVIDE MARIO, Viale Certosa 281, 20151 Milano, P.IVA 12795000962. I dati dei collaboratori (nome, numero di telefono, ruolo, zona e disponibilità) sono usati solo per organizzare i turni di lavoro e comunicare via WhatsApp, telefono o SMS. Non vengono venduti né ceduti a terzi per fini commerciali; sono trattati anche tramite i fornitori tecnici dei servizi di messaggistica e gestione contatti. Puoi chiedere in ogni momento accesso, correzione o cancellazione dei tuoi dati, o non ricevere più messaggi, scrivendo al numero +39 351 327 5542, come previsto dal Regolamento UE 2016/679 (GDPR).</p>
-  </div>
-</section>
+</main>
 
-<footer>
-  <div class="wrap">
-    © 2026 WORK FOR YOU DI COSTANTINO DAVIDE MARIO · P.IVA 12795000962 · Viale Certosa 281, 20151 Milano (MI)
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="logo light"><span class="mark" aria-hidden="true">W</span><span>Work <em>For You</em></span></div>
+    <p>© 2026 WORK FOR YOU DI COSTANTINO DAVIDE MARIO · P.IVA 12795000962 · Viale Certosa 281, 20151 Milano (MI)</p>
+    <p><a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
+
+<script>
+  var b = document.querySelector('.burger'), m = document.getElementById('menu');
+  b.addEventListener('click', function () {
+    var open = m.classList.toggle('open');
+    b.setAttribute('aria-expanded', open);
+  });
+  m.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', false); }
+  });
+</script>
 </body>
 </html>
